@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kritika Kreations | Bespoke Boutique &amp; Ethnic Couture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="#top" class="brand-name">Kritika Kreations</a>
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#custom-orders">Custom Tailoring</a></li>
+                    <li><a href="#inquiry">Inquire</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Bespoke Boutique &bull; Handcrafted Apparel</p>
+                    <h1>Timeless Craftsmanship, Tailored for Every Occasion</h1>
+                    <p class="hero-text">
+                        Kritika Kreations brings together curated festive wear, hand-finished embroidery, and personalized tailoring designed around individual style, comfort, and celebration.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#collections" class="btn btn-primary">Explore Collections</a>
+                        <a href="#inquiry" class="btn btn-secondary">Book Consultation</a>
+                    </div>
+                </div>
+                <div class="hero-note-card">
+                    <span class="note-label">Boutique Highlights</span>
+                    <ul>
+                        <li>Custom festive, bridal &amp; occasion ensembles</li>
+                        <li>Personalized fitting &amp; fabric guidance</li>
+                        <li>Direct inquiry &amp; appointment requests</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Our Story</p>
+                    <h2>About Kritika Kreations</h2>
+                </div>
+                <div class="about-box">
+                    <p>
+                        Kritika Kreations is a neighborhood boutique focused on thoughtful garment craftsmanship, rich textile selections, and attentive customer service. Whether a client is looking for a statement outfit for a family celebration or refined everyday ethnic wear, every piece is approached with care from fabric selection to final finishing.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections / Services -->
+        <section id="collections" class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">What We Offer</p>
+                    <h2>Signature Collections &amp; Services</h2>
+                </div>
+                <div class="cards-grid">
+                    <article class="card">
+                        <h3>Festive &amp; Occasion Wear</h3>
+                        <p>Curated suits, kurtas, and festive silhouettes crafted with balanced detailing for weddings, pujas, and family gatherings.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Made-to-Measure Tailoring</h3>
+                        <p>Custom stitching and fit adjustments tailored to your measurements and comfort preferences for a polished silhouette.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Bridal &amp; Trousseau Styling</h3>
+                        <p>Coordinated outfit planning, fabric pairing, and bespoke embroidery options for brides, bridesmaids, and close family.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Tailoring Process -->
+        <section id="custom-orders" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">How It Works</p>
+                    <h2>Custom Order Process</h2>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <span class="step-num">01</span>
+                        <h3>Share Your Vision</h3>
+                        <p>Tell us about your occasion, preferred colors, design references, and timeline.</p>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">02</span>
+                        <h3>Select Fabrics &amp; Fit</h3>
+                        <p>Choose textiles, trims, and custom measurement guidance suited to your style.</p>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">03</span>
+                        <h3>Craft &amp; Delivery</h3>
+                        <p>Receive carefully finished attire ready for final trials, pickup, or delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inquiry Form -->
+        <section id="inquiry" class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Get in Touch</p>
+                    <h2>Custom Order &amp; Appointment Inquiry</h2>
+                </div>
+                <form class="inquiry-form" id="boutiqueInquiryForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="clientName">Full Name</label>
+                            <input type="text" id="clientName" name="clientName" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientPhone">Phone Number</label>
+                            <input type="tel" id="clientPhone" name="clientPhone" placeholder="Enter phone or WhatsApp number" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceType">Requirement Type</label>
+                        <select id="serviceType" name="serviceType">
+                            <option value="Festive &amp; Occasion Wear">Festive &amp; Occasion Wear</option>
+                            <option value="Made-to-Measure Tailoring">Made-to-Measure Tailoring</option>
+                            <option value="Bridal &amp; Trousseau Styling">Bridal &amp; Trousseau Styling</option>
+                            <option value="General Boutique Inquiry">General Boutique Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Occasion &amp; Design Details</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Share event date, preferred fabric or color, and any questions..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Inquiry</button>
+                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p><strong>Kritika Kreations</strong> &mdash; Bespoke Boutique &amp; Custom Apparel</p>
+            <p>Student Showcase Project by Riddhika Tewari (Roll No: 26121038)</p>
+        </div>
+    </footer>
+
+    <script>
+        const inquiryForm = document.getElementById('boutiqueInquiryForm');
+        const formStatus = document.getElementById('formStatus');
+        if (inquiryForm && formStatus) {
+            inquiryForm.addEventListener('submit', function (event) {
+                event.preventDefault();
+                const name = document.getElementById('clientName').value.trim() || 'there';
+                formStatus.textContent = `Thank you, ${name}. Your inquiry note has been recorded for Kritika Kreations.`;
+                inquiryForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
